@@ -284717,6 +284717,7 @@ entity
 	connections
 	{
 		"OnMapSpawn" "sound_combineshieldwallidle_02,PlaySound,,0,-1"
+		"OnMapSpawn" "plug_cable_constraint,TurnOn,,0.1,-1"
 	}
 	"origin" "-3624 -739 440.216"
 	editor
@@ -691351,13 +691352,14 @@ entity
 {
 	"id" "594499"
 	"classname" "phys_lengthconstraint"
+	"targetname" "plug_cable_constraint"
 	"addlength" "80"
 	"attach1" "plug_start"
 	"attach2" "plug_end"
 	"attachpoint" "-1040 -2692 73"
 	"forcelimit" "0"
 	"minlength" "50"
-	"spawnflags" "0"
+	"spawnflags" "16"
 	"teleportfollowdistance" "90"
 	"torquelimit" "0"
 	"origin" "-1040 -2692 73"
